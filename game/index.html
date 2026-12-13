@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Light Fishing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wrap">
+  <header id="hud">
+    <div class="brand">First Light Fishing</div>
+    <div class="stat"><span>Day</span><strong id="hud-day">1</strong></div>
+    <div class="stat"><span>Sun</span><strong id="hud-sun">06:00</strong></div>
+    <div class="stat"><span>Coins</span><strong id="hud-coins">0</strong></div>
+    <div class="stat"><span>Caught</span><strong id="hud-caught">0</strong></div>
+    <div class="stat"><span>Best</span><strong id="hud-best">—</strong></div>
+  </header>
+
+  <section id="stage">
+    <div id="scene-box">
+      <canvas id="scene" width="960" height="600"></canvas>
+      <div id="overlay"></div>
+      <div id="toast" hidden></div>
+    </div>
+
+    <aside id="side">
+      <h2>Today's catch log</h2>
+      <ul id="log"></ul>
+      <p id="log-empty">Nothing yet. The lake is patient; be patient back.</p>
+
+      <h2>Tackle shop</h2>
+      <div id="shop"></div>
+
+      <h2>How to fish</h2>
+      <ul class="keys">
+        <li><kbd>Hold Space</kbd> charge the cast, release to throw</li>
+        <li><kbd>Space</kbd> strike when the bobber dives</li>
+        <li><kbd>Hold Space</kbd> reel in, release to ease tension</li>
+        <li>Keep the tension needle in the green until the fish tires</li>
+        <li><kbd>M</kbd> mute · <kbd>R</kbd> new day</li>
+      </ul>
+    </aside>
+  </section>
+
+  <footer id="bar">
+    <div id="objective">Cast into the bright water where fish shadows gather.</div>
+    <button id="action" type="button">Hold to cast</button>
+  </footer>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
